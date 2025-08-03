@@ -1,0 +1,813 @@
+<html>  
+<head>  
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">  
+  <style>  
+  body {  
+  margin: 5px;  
+  padding: 0;  
+  overflow-x: hidden;  
+  box-sizing: border-box;  
+  background-color:#f9faf7;  
+}  
+  .a{  
+    text-shadow: 1px  1px green;  
+  }  .container1{  
+    background-color: lightyellow;  
+    color:red;  
+    text-align:center ;  
+    font-size:35px;  
+padding: 4px;  
+border: 3px solid red;  
+border-radius: 10px;
+
+font-family: 'Lobster', cursive;
+outline: 2px solid green;
+}
+.b{
+color: green;
+text-shadow: 1px 1px red;
+
+}  
+.c{  
+  background-color: red;  
+  background-image: linear-gradient(blue, purple, red);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+width: 90%;
+display:inline-block;
+margin-left: 0px;
+padding:5px ;
+font-family: 'Great Vibes', cursive;
+font-size: 40px;
+
+}  
+.back{  
+  background-color: lightgray;  
+  width: 90%;  
+  border-radius: 50px 10px ;  
+  margin-top:5px;  
+  display:inline-block;  
+  border-left: 7px solid red;  
+  border-right: 7px solid red;  
+  box-shadow: 0px 0px 5px black;  
+}
+
+.back:hover{
+transform: scale(1.05) rotateY(360deg);
+transition: 2s ;
+}
+.scroll{
+background-color: lightgray;
+color:purple;
+font-size: 18px;
+padding: 7px;
+text-align: center;
+animation: color 10s linear infinite;
+border-radius:10px;
+
+width: 98%;  
+}
+
+@keyframes color{
+0%{ color:red;}
+25%{ color:green;}
+50%{ color:black;}
+75%{ color:blue;}
+100%{ color:lime;}
+}
+.container {
+scroll-snap-type: x mandatory;
+overflow-x: scroll;
+display: flex;
+width: 100%;
+height: 500px;
+scroll-behavior: smooth;
+border-radius: 15px;
+border:3px solid black;
+}
+.child {
+flex: 0 0 100%;
+scroll-snap-align: start;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 40px;
+color: #fff;
+}
+.child:nth-child(1) { background: red; }
+.child:nth-child(2) { background: green; }
+.child:nth-child(3) { background: blue; }
+.child:nth-child(4) { background: purple; }
+.child:nth-child(5) { background: lime; }
+.dots {
+text-align: center;
+margin-top: 0px;
+font-size: 27px;
+}
+.dot {
+width: 10px;
+height: 10px;
+border-radius: 50%;
+background: gray;
+display: inline-block;
+margin: 5px;
+}
+.dot.active {
+background: black;
+}
+
+ul {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+padding: 8px;
+margin-top: 5px;
+box-shadow: 0px 0px 10px black;
+background-color: pink;
+position: sticky;
+top: 6px;
+}
+
+ul li {
+list-style: none;
+padding: 7px;
+background-color: black;
+color: white;
+border-radius: 10px;
+font-size: 15px;
+margin: 2px;
+display:inline-block;
+height:25px;
+}
+li:hover{
+background-color: lightgray;
+color:black;
+border: 2px solid black;
+padding: 7px;
+transition:0.3s;
+}
+li:active{
+color: red;
+background-color: yellow;
+}
+.menu{
+background-color: white;
+height: auto;
+width: auto;
+position: sticky;
+top: 0;
+}
+
+#upload{  
+    
+  background-color: #58fdf5;  
+  color: #0d2c55;  
+  border: 2px solid black;  
+  text-align: center;  
+  font-size: 30px;  
+  border-radius: 10px;  
+  padding: 5px;  
+  position: sticky;  
+  top: 55px;
+
+margin-top: -5px;
+display: inline-block;
+width: 97.5%;
+box-shadow: 0px 7px 0px white;
+}
+
+#upload:hover{  
+  background-color: lightgray;  
+  color: black;  
+  transition: 0.3s;  
+  padding: 7px;  
+}  
+#upload:active{  
+  background-color: yellow;  
+  color: red;  
+}  
+
+
+.imgcolor {
+
+background-color: lightyellow;
+padding: 3px;
+border-radius: 10px;
+margin-top: 5px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+}
+
+.product-card1 {
+background-color: lightgray;
+border-radius: 0px 0px 10px 10px;
+
+width: 346px;
+height:200px;
+text-align: center;
+padding:7px;
+
+}
+.product1{
+background-color: white;
+height: 586px;
+border-radius: 10px;
+box-shadow: 0px 0px 5px black;
+border:2px solid black;
+
+}
+.product-card {
+background-color: lightgray;
+border-radius: 0px 0px 10px 10px;
+width: 346px;
+height:160px;
+text-align: center;
+padding:7px;
+
+}
+.product{
+background-color: yellow;
+height: 546px;
+border:2px solid black;
+border-radius: 10px;
+box-shadow: 0px 0px 10px black;
+
+}
+.product-card1 h3 {
+margin-bottom: 0px;
+color: #0d2c55;
+}
+.product-card1 p {
+margin: 5px 0;
+font-size: 20px;
+color:green;
+}
+
+.product-card h3 {
+margin-bottom: 10px;
+color: #0d2c55;
+}
+
+.product-card p {
+margin: 5px 0;
+font-size: 20px;
+color:green;
+}
+
+.buy-btn {
+padding: 9px 22px;
+background-color: #00b4c9;
+color: white;
+border: 2px solid blue;
+border-radius: 5px;
+font-size: 20px;
+cursor: pointer;
+}
+
+.buy-btn:hover {
+background-color: darkgreen;
+}
+
+.buy-btn:active {
+background-color: yellow;
+color: red;
+}
+
+.size-options {
+display: flex;
+gap: 10px;
+margin-top: 10px;
+}
+
+.size-options input[type="radio"] {
+display: none;
+}
+
+.size-options .circle {
+display: inline-block;
+width: 45px;
+height: 45px;
+line-height: 45px;
+text-align: center;
+border: 2px solid gray;
+border-radius: 50%;
+font-weight: bold;
+color: black;
+cursor: pointer;
+transition: 0.3s;
+background-color: white;
+}
+
+.size-options input[type="radio"]:checked + .circle {
+background-color: green;
+color: white;
+border: 2px solid black;
+
+}
+.ab{
+background-color:red;
+height:368px;
+width:360px;
+display:inline-block;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius:8px 8px 0px 0px;
+border-bottom:4px solid black;
+
+}
+
+#ab1, #ab2, #ab3, #ab4, #ab5, #ab6, #ab7, #ab8{
+width:360px;
+height:368px;
+border-radius:8px 8px 0px 0px;
+}
+
+  </style>  
+</head>  
+<body>  
+  <div class="container1"><b><span class="a">S. K. T-Shirt Printing</span>  <span class="b">👕ANd 🎁</span>
+
+  <div class="back">  
+<span class="c">Gift Gallery</span></b></div>  
+<span style="  
+  display: inline-block;  
+  font-family: 'Pacifico' cursive ;  
+  font-size: 22px;  
+  font-weight: normal;  
+  background: linear-gradient(90deg, #ff6a00, #ee0979);  
+  -webkit-background-clip: text;  
+  -webkit-text-fill-color: transparent;  
+  text-align: center;  
+  letter-spacing: 1px;  
+">  
+  Every Print Speaks Your Love Story…  
+</span>  
+  </div>  
+<div class="scroll"><b><marquee direction="up" scrollamount="2">Saurabh T-Shirt Printing & Gift Gallery</marquee></b></div>    <div class="container" id="slider">  
+    <div class="child">  
+<img src="img2.png" style="height: 500px; width: 100%; ">  
+      </div>  
+    <div class="child">  
+      <img src="img1.png" height="500px" width="100%">  
+      </div>  
+    <div class="child">  
+            <img src="img3.png" height="500px" width="100%">  
+    </div>  
+    <div class="child">  
+       <img src="img4.png" height="500px" width="100%">  
+    </div>  
+    <div class="child">  
+        <img src="Img5.jpg" height="500px" width="100%">  
+    </div>  
+  </div>    <div class="dots">  
+    <span class="dot active"></span>  
+    <span class="dot"></span>  
+    <span class="dot"></span>  
+    <span class="dot"></span>  
+     <span class="dot"></span>  
+  </div>    <div class="menu">  
+<ul>  
+  <b>   
+  <li>Home</li>  
+      <a href="About us1.html" style="text-decoration:none; color:white;"><li>About us</li></a>   
+      <a href="Contact us1.html" style="text-decoration:none; color:white;"><li>Contact us</li></a>  
+   <a href="My Order.html" style="text-decoration:none; color:white;"><li>My Order</li></a>  
+          </b>        
+  </ul>  
+<a href="Choose your photo.html" style="text-decoration:none; color:black;">  <div id="upload"><b>Customise your product</b>  
+  </div></a>  
+  </div>  
+  <div class="imgcolor">    <div class="product1">  
+    <a href="productPage1.html">  
+    <div class="ab">  
+  <img src="Pic10.jpg" id="ab1" alt="Custom T-Shirt" >            
+    </div>  
+    </a>  <div class="product-card1">  
+
+<h3>🧥 Product: Custom T-Shirt</h3>  
+<p>📏 Size:
+
+  <div class="size-options">  
+  <label>  
+    <input type="radio" name="size" value="6-8" checked>  
+    <span class="circle">6-8</span>  
+  </label>  
+  <label>  
+    <input type="radio" name="size" value="9-11">  
+    <span class="circle">9-11</span>  
+  </label>  
+  <label>  
+   <input type="radio" name="size" value="12-15">  
+    <span class="circle">12-15</span>  
+  </label>  
+    <label>  
+   <input type="radio" name="size" value="16-18">  
+    <span class="circle">16-18</span>  
+  </label>  
+    <label>  
+   <input type="radio" name="size" value="19-21">  
+    <span class="circle">19-21</span>  
+  </label>  
+      <label>  
+   <input type="radio" name="size" value="free">  
+    <span class="circle">Free</span>  
+  </label>  </div>  </p>  
+<p>💰 Price: ₹<span id="price1">199</span></p>  
+  Free Delivery   
+<button class="buy-btn">Buy Now</button>  
+</div>
+
+  </div>  
+<div class="product">  
+  <a href="productPage2.html">  
+      <div class="ab">  
+  <img src="Pic11.png" id="ab2" alt="Magic Mug">            
+            </div>  
+  </a>  
+  <div class="product-card">  
+    <h3>☕ Product: Magic Mug</h3>  
+    <p>📏 Size: Standard</p>  
+    <p>💰 Price: ₹249</p>  
+      Free Delivery   
+    <button class="buy-btn">Buy Now</button>  
+  </div>  
+  </div>  <div class="product">  
+  <a href="productPage3.html">  
+   <div class="ab">  
+  <img src="Pic12.png" id="ab3" alt="Mug / cup">            
+            </div>  
+  </a>  
+  <div class="product-card">  
+    <h3>☕ Product: Mug</h3>  
+    <p>📏 Size: Standard</p>  
+    <p>💰 Price: ₹199</p>  
+      Free Delivery   
+    <button class="buy-btn">Buy Now</button>  
+  </div>  
+  </div>  <div class="product">  
+  <a href="productPage4.html">  
+     <div class="ab" >  
+  <img src="Pic4.jpg" id="ab4" alt="Heart Shape Pellow">            
+            </div>  
+  </a>  
+  <div class="product-card">  
+    <h3>💝  Product: Heart Shape Pillow</h3>  
+    <p>📏 Size: Standard</p>  
+    <p>💰 Price: ₹299</p>  
+      Free Delivery   
+    <button class="buy-btn">Buy Now</button>  
+  </div>  
+  </div>  <div class="product1">  <div class="ab">
+
+  <img src="Pic22.jpg" id="ab5" alt="Phtot Frame">            
+            </div>    <div class="product-card1">  
+    <h3>🖼️ Product: Photo Frame</h3>  
+    <p>📏 Size:     <div class="size-options">  
+  <label>  
+    <input type="radio" name="size" value="4×6" checked>  
+    <span class="circle">4×6</span>  
+  </label>  
+  <label>  
+    <input type="radio" name="size" value="5×7">  
+    <span class="circle">5×7</span>  
+  </label>  
+  <label>  
+   <input type="radio" name="size" value="8×10">  
+    <span class="circle">8×10</span>  
+  </label>  
+    <label>  
+   <input type="radio" name="size" value="8.5×11">  
+    <span class="circle">9×11</span>  
+  </label>  
+      <label>  
+   <input type="radio" name="size" value="12×18">  
+    <span class="circle">12×18</span>  
+  </label>  
+        <label>  
+   <input type="radio" name="size" value="16×20">  
+    <span class="circle">16×20</span>  
+  </label>  
+</div>  </p>  
+<p>💰 Price: <span id="price"> ₹<span id="price2">449</span></p>  
+<p>  Free Delivery   
+<button class="buy-btn">Buy Now</button></p>
+
+  </div>  
+  </div>  <div class="product">  <div class="ab">  
+<img src="Pic36.png" id="ab6" alt="Keychain">            
+        </div>
+
+  <div class="product-card">  
+    <h3>🔑 Product: Keychain</h3>  
+    <p>📏 Size: Small</p>  
+    <p>💰 Price: ₹119</p>  
+      Free Delivery   
+    <button class="buy-btn">Buy Now</button>  
+  </div>  
+  </div>  <div class="product">  
+  <a href="productPage7.html">  
+           <div class="ab">  
+  <img src="Pic18.jpg" id="ab7" alt="Mobile Cover">            
+            </div>  
+  </a>  
+  <div class="product-card">  
+    <h3>📱 Product: Mobile Cover</h3>  
+    <p>📏 Size: For All Models</p>  
+    <p>💰 Price: ₹199</p>  
+      Free Delivery   
+    <button class="buy-btn">Buy Now</button>  
+  </div>  
+  </div>  <div class="product">  
+  <a href="productPage8.html">  
+         <div class="ab">  
+  <img src="Pic17.jpg" id="ab8" alt="Cap">            
+            </div>  
+</a>  
+  <div class="product-card">  
+    <h3>🧢 Product: Cap</h3>  
+    <p>📏 Size: Adjustable</p>  
+    <p>💰 Price: ₹149</p>  
+  Free Delivery   
+  <button class="buy-btn">Buy Now</button>  
+  </div>  
+  </div>    </div>    <div class="instructions">  
+  <h3>👕 अपना डिज़ाइन अपलोड करें और प्रीव्यू देखें 🎁</h3>  
+  <p>1️⃣ ऊपर दिए गए "Choose Your Design” बटन पर क्लिक करें।<br>  
+     2️⃣ अपनी टी-शर्ट या मग का डिज़ाइन चुनें।<br>  
+     3️⃣ हम उसे प्रिंट करके आपके पास भेजेंगे।</p>    <h3>📦 हम किन चीजों पर प्रिंट करते हैं?</h3>  
+<p>👕 T-Shirts | ☕ Coffee Mugs |  Magic Cup <br><br>🔑keychains |📱 Mobile Covers | 🖼️ Photo Frames <br><br> 🧢Cap | Pillow</p>    <h3>💡 एक शानदार डिज़ाइन चुनने की टिप्स:</h3>  
+  <p>🎨 हाई-क्वालिटी फोटो अपलोड करें<br>  
+     🖌️ टेक्स्ट साफ और बड़ा रखें<br>  
+     🌈 ब्राइट कलर डिज़ाइन ज़्यादा अच्छा दिखता है</p>    <h3>❤️ कोई भी चीज़ यादगार बन सकती है...</h3>  
+  <p>🎁 एक टी-शर्ट या मग सिर्फ सामान नहीं होता,<br>  
+     वो किसी की मुस्कान, एक याद, या आपका प्यार हो सकता है।<br>  
+     🥹 तो बस एक डिज़ाइन भेजिए... और हम आपकी भावनाओं को प्रिंट कर देंगे।</p>    <h3>💝 अपनों के लिए कुछ खास कीजिए...</h3>  
+  <p>👩‍❤️‍👨 क्या किसी को गिफ्ट देना है?<br>  
+     🧒 क्या बच्चे की बर्थडे है?<br>  
+     👵 या मम्मी-पापा को सरप्राइज़ देना है?<br><br>  
+     ✨ अपने दिल से डिज़ाइन बनाइए और हम उसे सुंदर गिफ्ट में बदल देंगे!</p>  <p style="text-align:center; font-size: 18px; color:#0d2c55; margin-top: 5px;">  
+✨ बस ऑर्डर करे या  एक डिज़ाइन भेजो, बाकी का जादू हम करेंगे! ✨  
+</p>  
+</div>  
+  <script>  
+    var slider = document.getElementById("slider");  
+    var dots = document.querySelectorAll(".dot");  
+    var index = 0;  setInterval(function () {  
+  index = (index + 1) % dots.length;  
+
+  slider.scrollTo({  
+    left: index * slider.clientWidth,  
+    behavior: "smooth"  
+  });  
+
+  for (var i = 0; i < dots.length; i++) {  
+    dots[i].classList.remove("active");  
+  }  
+  dots[index].classList.add("active");  
+}, 3500);
+
+</script>  
+</body>  
+</html>  
+1 file hai  <html>  
+  <head>  
+    <title>About us</title>  
+    <style>  
+    .about-container {  
+  background-color: #fff8f0;  
+  padding: 20px;  
+  border-radius: 15px;  
+  font-family: 'Segoe UI', sans-serif;  
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  
+  color: #333;  
+  line-height: 1.8;  
+margin-top:0px;  
+}  .about-title {
+color: #d6336c;
+font-family: 'Lobster', cursive;
+text-align: center;
+margin-bottom: 20px;
+font-size: 45px;
+}
+
+.about-container p {
+font-size: 18px;
+margin-bottom: 20px;
+}
+
+.about-container strong {
+color: #e76f51;
+}
+
+.about-footer {
+text-align: center;
+font-size: 18px;
+}
+
+.highlight-pink {
+color: #ff006e;
+}
+
+.highlight-purple {
+color: #9b5de5;
+}
+
+.highlight-blue {
+color: #00b4d8;
+}
+
+.highlight-green {
+color: #6a994e;
+}
+
+.highlight-orange {
+color: #f9844a;
+}
+a {
+text-decoration: none;
+}
+.h1{
+font-size: 23px;
+font-family: 'Lobster', cursive;
+background-color: red;
+width: 85%;
+display: inline-block;
+padding: 10px;
+
+border-radius: 10px;
+text-align: center;
+color: yellow;
+z-index: 1000;
+position: absolute;
+}
+.m{
+font-size: 38px;
+text-align: center;
+margin-left: 35%;
+}
+.ab{
+display: inline-block;
+margin-left: -30px;
+font-size: 25px;
+}
+.all{
+margin-left: 20px;
+display: inline-block;
+}
+
+ul {
+background-color: pink;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+padding: 10px;
+margin: 0;
+border-radius: 10px;
+box-shadow: 0px 0px 8px black;
+position: sticky;
+top: 0;
+z-index: 999999;
+
+}
+
+ul li {
+list-style: none;
+background-color: black;
+color: white;
+padding: 6px ;
+font-size: 16px;
+border-radius: 10px;
+
+display: inline-block;
+}
+ul li:active{
+background-color: yellow;
+color:red;
+transition: 0.5;
+}
+li:hover{
+background-color: lightgray;
+color: black;
+border:2px solid black;
+}
+#upload{
+text-align: center;
+background-color: #58fdf5 ;
+font-size: 30px;
+margin-block: 5px;
+padding: 4px;
+position: sticky;
+top: 57px;
+border: 2px solid black;
+z-index: 999999;
+border-radius: 10px;
+box-shadow: 0px 5px 0px white;
+}
+#upload:hover{
+background-color: lightgray;
+color: black;
+}
+#upload:active{
+background-color: yellow;
+color:red;
+}
+</style>
+</head>
+<body>
+<ul><b>
+
+  <li> <a href="T-shirt print business.html"  style="text-decoration: none; color: white;">Home</a></li>  
+      <li>About us </li>  
+          <li><a href="contact us1.html" style="text-decoration:none; color:white;">contact us</a></li>  
+              <li><a href="My Order.html" style="text-decoration:none; color:white;">My Orader</a></li>  
+  </ul>  
+  </b>    <div id="upload"><b>        <a href="Choose your photo.html" style="text-decoration:none; color:black;">Customise your product</a></b>    </div>  <div class="about-container"><sapn class="ab">👉</span>  
+  <div class="h1" id="fallingBox" onclick="click()"><b>S.K. T-Shirt Printing and Gift Gallery</b></div><span class="m">👻🫣👻</span>  
+  <d8v class="all">  
+  <h2 class="about-title">🧵 हमारे बारे में <span style="color:blue;">(About Us)</span></h2>    <p>  
+    <strong>S.K. T-Shirt Printing & Gift Gallery</strong> एक ऐसा प्लेटफॉर्म है जहाँ आपकी भावनाएँ रंगों और डिज़ाइन के ज़रिए ज़िंदा होती हैं।<br>  
+    हम सिर्फ कपड़ों या मग्स पर प्रिंट नहीं करते — हम आपकी <span class="highlight-pink">यादों</span>, <span class="highlight-purple">प्यार</span>, और <span class="highlight-blue">जज़्बात</span> को एक सुंदर तोहफे में बदलते हैं।  
+  </p>    <p>  
+    🎨 चाहे आपको हो यूनिक टी-शर्ट चाहिए,<br>  
+    या किसी ख़ास को देना हो एक पर्सनलाइज्ड गिफ्ट — <br>  
+    हम हर डिज़ाइन को <strong class="highlight-green">दिल से</strong> बनाते हैं।  
+  </p>    <p>  
+    📍 <strong>हमारा उद्देश्य:</strong><br>  
+    हर ग्राहक की कल्पना को हकीकत में बदलना<br>  
+    और उन्हें एक ऐसा प्रिंटेड गिफ्ट देना जो <span class="highlight-orange">हमेशा याद रहे</span>।  
+  </p>    <p>  
+    🛍️ <strong>हम क्या बनाते हैं?</strong><br>  
+    ✔️ कस्टम T-Shirts<br>  
+    ✔️ मैजिक और सिंपल Coffee Mugs<br>  
+    ✔️ मोबाइल कवर, Keychains<br>  
+    ✔️ फोटो फ्रेम्स और बहुत कुछ!  
+  </p>    <p>  
+    🤝 <strong>हमें क्यों चुनें?</strong><br>  
+    💎 हाई-क्वालिटी प्रिंटिंग<br>  
+    💖 इमोशनल टच के साथ डिज़ाइन<br>  
+    ⏰ समय पर डिलीवरी<br>  
+    🤗 भरोसेमंद और प्यार से भरी सर्विस  
+  </p>    <p>  
+    😃 <strong>हमारा पता:</strong><br>  
+    उत्तर प्रदेश, जिला - <span class="highlight-green">सीतापुर</span>, पोस्ट - <span class="highlight-green">कमलापुर</span><br>  
+    रोड - जयरामपुर | निकट - <br>  
+    रामेश्वरी त्रिपाठी विद्या मंदिर स्कूल वा  
+    <span  style="color:red;">  
+    <br>गुड्डू गारमेंट की दुकान।</span>  
+  </p>  
+  <b>  
+<p>Mo. Number 📞 :- 9838881619</p>  
+<p>Mo. Number 📞 :- 9198127065</p>  
+<p> Instagram :-  
+<a href="https://www.instagram.com/mahendrajatav4308?igsh=MTcyMDIzeHBlbGFxYQ==" class="a">@mahendrajatav4308</a>  
+Instagram:- <a href="https://www.instagram.com/saurabhindian03?igsh=MWVpNGVvNThvMzV4NQ==" class="a">@saurabhindian03</a><br>  
+My Youtube Channel:-  
+</p>    <p class="about-footer">  
+    🙏 धन्यवाद कि आपने हमें चुना — <br>  
+    चलिए मिलकर कुछ <strong class="highlight-orange">ख़ास</strong> बनाते हैं,<br>  
+    किसी की <strong class="highlight-purple">यादों</strong> को <strong class="highlight-pink">यादगार</strong> बनाते हैं 🥰  
+  </p>  
+  </b>  
+  </div>  
+</div>  
+<script>  
+function fallBounceReturn(elementId) {  
+  const el = document.getElementById(elementId);  const originalTop = el.offsetTop;
+const originalLeft = el.offsetLeft;
+el.style.position = "absolute";
+el.style.left = originalLeft + "px";
+
+let y = 0;
+let velocity = 0;
+let gravity = 3;
+let bounceCount = 0;
+const ground = 700; // नीचे तक कितना गिरे, px में
+
+let falling = setInterval(() => {
+velocity += gravity;
+y += velocity;
+
+if (y >= ground) {  
+  y = ground;  
+  velocity = -velocity * 0.8; // bounce  
+  bounceCount++;  
+}  
+
+el.style.top = y + "px";  
+
+if (bounceCount >= 4 && Math.abs(velocity) < 1) {  
+  clearInterval(falling);  
+    
+  // वापसी animation  
+  let returnInterval = setInterval(() => {  
+    y -= 10;  
+    if (y <= originalTop) {  
+      clearInterval(returnInterval);  
+      el.st
